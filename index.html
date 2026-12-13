@@ -25,20 +25,21 @@
       <h2>About Me</h2>
       <p>
         I'm a member of the class of 2028 at Dickinson College. 
-        I am a Data Analytics and Quantitative Economics double major.
-        I am especially interested in geographic problems that pertain to Economics and/or Human Development. 
+        I am a Data Analytics and Quantitative Economics double major. 
+        I am especially interested in geographic problems that pertain to Economic Development. 
       </p>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
+      <p>Note: All maps are made using ArcGIS Pro unless otherwise specified</p>
 
       <div class="project">
-        <h3>A Map of No Vehicle Rates in Cumberland County</h3>
+        <h3>No Vehicle Rates in Cumberland County</h3>
         <object class="map-preview" data="assets/maps/lab-7-map.pdf" type="application/pdf" aria-label="GIS Lab 7 map preview">
           <p>Your browser cannot display this PDF. <a href="assets/maps/lab-7-map.pdf">Open the map PDF</a> to view it.</p>
         </object>
-        <p>The map uses different Break methods to show how the same data can tell a different story. This is a class exercise from my skills from my GIS coursework at Dickinson College.</p>
+        <p> This is a class exercise from my GIS coursework at Dickinson College. The map uses different Break methods to show how the same data can tell a different story.</p>
         <p>
           <a href="assets/maps/lab-7-map.pdf" target="_blank" rel="noopener">View full map (PDF, opens in a new tab)</a>
           &middot; <a href="assets/maps/lab-7-map.pdf" download>Download map</a>
@@ -46,34 +47,53 @@
       </div>
 
       <div class="project">
-        <h3>A Map of Potential Tree locations</h3>
-        <object class="map-preview" data="assets/maps/lab-4-map.pdf" type="application/pdf" aria-label="GIS Lab 4 map preview">
-          <p>Your browser cannot display this PDF. <a href="assets/maps/lab-4-map.pdf">Open the map PDF</a> to view it.</p>
+        <h3>The Sutiability for the Siting of Landfill</h3>
+        <object class="map-preview" data="assets/maps/lab-10-map.pdf" type="application/pdf" aria-label="GIS Lab 10 map preview">
+          <p>Your browser cannot display this PDF. <a href="assets/maps/lab-10-map.pdf">Open the map PDF</a> to view it.</p>
         </object>
-        <p>The development of the map incorporates buffer analysis, digitizing, and other vector analysis techniques to identify and evaluate suitable locations for tree planting. This is a class exercise from my GIS coursework at Dickinson College.</p>
+        <p> This is a class exercise from my GIS coursework at Dickinson College. The development of the map incorporates buffer analysis, overlay analysis, and raster calculations to identify and evaluate suitable locations for a landfills based on current land use and enviromental variables.</p>
         <p>
-          <a href="assets/maps/lab-4-map.pdf" target="_blank" rel="noopener">View full map (PDF, opens in a new tab)</a>
-          &middot; <a href="assets/maps/lab-4-map.pdf" download>Download map</a>
+          <a href="assets/maps/lab-10-map.pdf" target="_blank" rel="noopener">View full map (PDF, opens in a new tab)</a>
+          &middot; <a href="assets/maps/lab-10-map.pdf" download>Download map</a>
         </p>
       </div>
 
       <div class="project">
-        <h3>Fare Evasion Analysis</h3>
-        <object class="map-preview" data="assets/maps/NoTap_Minrty.pdf" type="application/pdf" aria-label="DC Metro fare evasion project map">
-          <p>Your browser cannot display this PDF. <a href="assets/maps/NoTap_Minrty.pdf">Open the project map</a> to view it.</p>
-        </object>
-        <p>
-          *In Progress* Exploring correlational relationships with fare evasion on the DC Metro's Green and Red lines.
-          This project connects WMATA Ridership data. WMATA Station data, and vulnerability data. 
-          The map is the product of Data transformations using the Pandas Package, Spatial Analysis using tools in ARCGIS,
-          and modeling using the scikit-learn Package. 
-        </p>
-        <p>
-          <a href="https://github.com/griffithwilliam545-tech/dcMetroFareEvasion" target="_blank" rel="noopener">View Project on GitHub</a>
-          &middot; <a href="assets/maps/NoTap_Minrty.pdf" target="_blank" rel="noopener">View full map (PDF, opens in a new tab)</a>
-          &middot; <a href="assets/maps/NoTap_Minrty.pdf" download>Download map</a>
-        </p>
+        <h3 id="group-project-title">Streelights and Car Crashes (Group Project)</h3>
+        <div class="map-gallery" id="group-maps" role="region" aria-labelledby="group-project-title" tabindex="0">
+          <div class="map-slide" id="group-map-west">
+            <object class="map-preview" data="assets/maps/groupProjWest.pdf" type="application/pdf" aria-label="West group project map">
+              <p>Your browser cannot display this PDF. <a href="assets/maps/groupProjWest.pdf">Open the West map PDF</a>.</p>
+            </object>
+            <p>
+            <p>This map was part of a self directed group project, though I completed all the data cleaning and map development. These maps work to visualize streetlights and vehicle accidents at night, to help understand what areas may need attention when it comes to traffic safety at night.
+                 The map was developed with the help of data cleaning via Pandas, and Arcpy, aswell as buffer analysis</p>
+              <a href="assets/maps/groupProjWest.pdf" target="_blank" rel="noopener">View West map (PDF, opens in a new tab)</a>
+              &middot; <a href="assets/maps/groupProjWest.pdf" download>Download West map</a>
+            </p>
+          </div>
+          <div class="map-slide" id="group-map-east">
+            <object class="map-preview" data="assets/maps/groupProjEast.pdf" type="application/pdf" aria-label="East group project map">
+              <p>Your browser cannot display this PDF. <a href="assets/maps/groupProjEast.pdf">Open the East map PDF</a>.</p>
+            </object>
+
+            <p>
+              <a href="assets/maps/groupProjEast.pdf" target="_blank" rel="noopener">View East map (PDF, opens in a new tab)</a>
+              &middot; <a href="assets/maps/groupProjEast.pdf" download>Download East map</a>
+            </p>
+          </div>
+        </div>
+        <div class="map-pagination" role="group" aria-label="Choose a group project map">
+          <button type="button" aria-label="Show West map" aria-controls="group-maps" aria-current="true"></button>
+          <button type="button" aria-label="Show East map" aria-controls="group-maps"></button>
+        </div>
       </div>
+      
+
+      <div class="project">
+        <h3>Transportation project about buses in peripheral suburbs coming soon</h3>
+      </div>
+
 
     </section>
 
@@ -87,5 +107,23 @@
     <p>© 2026 Your Name</p>
   </footer>
 
+  <script>
+    const groupMaps = document.querySelector('#group-maps');
+    const mapButtons = document.querySelectorAll('.map-pagination button');
+    const mapSlides = groupMaps.querySelectorAll('.map-slide');
+
+    mapButtons.forEach((button, index) => {
+      button.addEventListener('click', () => {
+        groupMaps.scrollLeft += mapSlides[index].getBoundingClientRect().left
+          - groupMaps.getBoundingClientRect().left;
+      });
+    });
+
+    groupMaps.addEventListener('scroll', () => {
+      const eastMapIsVisible = groupMaps.scrollLeft > (groupMaps.scrollWidth - groupMaps.clientWidth) / 2;
+      mapButtons[0].setAttribute('aria-current', String(!eastMapIsVisible));
+      mapButtons[1].setAttribute('aria-current', String(eastMapIsVisible));
+    }, { passive: true });
+  </script>
 </body>
 </html>
